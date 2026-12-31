@@ -4,3 +4,5 @@
 .cover.feature-cover{padding:0;aspect-ratio:1024/500;background:transparent}.cover.feature-cover img{width:100%;height:auto;aspect-ratio:1024/500;object-fit:contain;border-radius:0}
 
 .cover.azkar-preview{flex-direction:column;gap:8px;background:#1b2945;color:#f4d99a;text-align:center;padding:20px}.azkar-preview span{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1;font-weight:800;letter-spacing:-.045em}.azkar-preview small{font-size:clamp(.78rem,1.6vw,1.05rem);color:#e6e9ef}.upcoming-app .app-heading{min-height:51px}.coming-soon{display:inline-flex;align-items:center;min-height:40px;color:#765820;font-size:.9rem;font-weight:700;background:#f7f3ea;padding:8px 14px;border-radius:8px}@media(max-width:780px){.coming-soon{min-height:36px}}
+
+.grid>.app{display:flex;flex-direction:column;align-items:stretch}.grid>.app .cover{flex:none}.grid>.app .app-heading{min-height:51px}.grid>.app .store-row{margin-top:auto;min-height:40px}.grid>.app .privacy-link{align-self:flex-start}@media(max-width:780px){.grid>.app .store-row{min-height:36px}}
